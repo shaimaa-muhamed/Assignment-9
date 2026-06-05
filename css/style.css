@@ -1,0 +1,332 @@
+/* *============= Global Style =============== */
+:root {
+  --purple-color: #6034f9;
+  --blue-color: #1a65fe;
+  --orange-color: #ff7c00;
+  --red-color: #f10032;
+  --dark-gray-color: #6a7282;
+  /* --light-gray-color:red; */
+  --main-duration: 300ms;
+}
+body {
+  height: 2000px;
+  padding-top: 90px;
+  font-family: "Inter", sans-serif;
+  background-color: #f0f5fc;
+}
+a {
+  display: inline-block;
+  color: inherit;
+}
+span {
+  display: inline-block;
+}
+img {
+  max-width: 100%;
+}
+.w-fit-content {
+  width: fit-content;
+}
+.bg-purple {
+  background-color: #5537f7;
+}
+.fs-12 {
+  font-size: 12px;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.dark-gray-color {
+  color: var(--dark-gray-color);
+}
+/* ^===========================< NavBar >===================  */
+.navbar {
+  box-shadow: 0px 0px 6px 0px #bbb9b995;
+  background-color: rgba(255, 255, 255, 0.915) !important;
+}
+h1 span {
+  color: #7f22fe;
+}
+.brand-icon,
+.summry-icon {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: var(--purple-color);
+}
+.brand-icon i,
+.summry-icon i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+.add-contact-btn {
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  background-image: linear-gradient(
+    to right,
+    var(--purple-color) 40%,
+    var(--blue-color)
+  );
+  transition:
+    transform var(--main-duration),
+    box-shadow var(--main-duration);
+}
+.add-contact-btn:hover {
+  box-shadow: 1px 6px 6px 0px rgba(117, 117, 117, 0.488);
+  transform: translateY(-4px);
+}
+.nav-link div {
+  width: 40px;
+  height: 40px;
+  transition: background-color var(--main-duration);
+}
+.nav-link div:hover {
+  background-color: rgba(139, 139, 139, 0.072);
+}
+.nav-item img {
+  width: 40px;
+  height: 40px;
+}
+/* ?=============< summry-section >========== */
+.summry-icon {
+  background-color: var(--blue-color);
+}
+.summry-card {
+  box-shadow: 0px 0px 1px 0px rgba(117, 117, 117, 0.488);
+  transition: box-shadow var(--main-duration);
+}
+.summry-card:hover {
+  box-shadow: 1px 3px 6px 0px rgba(117, 117, 117, 0.488);
+}
+.fav--card .summry-icon {
+  background-color: var(--orange-color);
+}
+.emergency--card .summry-icon {
+  background-color: #f20135;
+}
+
+/* ~================< All Contact Section >================= */
+
+.search-input i {
+  position: absolute;
+  top: 22px;
+  left: 30px;
+  color: rgb(169, 163, 163);
+}
+.search-input input::placeholder {
+  color: rgb(210, 209, 209);
+  font-size: 15px;
+  font-weight: 500;
+}
+.form-control {
+  border: 1px solid rgba(128, 128, 128, 0.424);
+}
+.form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: var(--purple-color);
+
+  /* outline:2px solid var(--purple-color); */
+  box-shadow: 0px 0px 3px 1px #9334f952;
+}
+.card-contact {
+  box-shadow: 0px 0px 7px 1px rgba(181, 181, 181, 0.371);
+  transition: box-shadow var(--main-duration);
+}
+.card-contact:hover {
+  box-shadow: 0px 0px 7px 2px rgba(181, 181, 181, 0.807);
+}
+.contact-profile {
+  width: 60px;
+  height: 55px;
+  background-color: #e31fae;
+}
+
+.contact-profile div {
+  width: 24px;
+  height: 24px;
+  padding: 3px 0 0 3px;
+  font-size: 10px;
+  color: white;
+  background-color: #ffb900;
+  border: 2px solid white;
+}
+.contact-profile .emg-badge {
+  top: -6px;
+  right: -7px;
+}
+
+.contact-profile .fav-badge {
+  background-color: #ff2056;
+  bottom: -6px;
+  right: -6px;
+}
+
+.email-icon,
+.location-icon {
+  width: 25px;
+  height: 25px;
+  background-color: #e0dcf2ad;
+}
+.location-icon {
+  background-color: #d0fae5;
+}
+.email-icon:hover {
+  background-color: #cac5e1;
+}
+.email-icon i {
+  color: #7f22fe;
+}
+.phone--icon i {
+  color: #009966;
+}
+.phone--icon:hover {
+  background-color: #bce8d2;
+}
+.location-icon i {
+  color: #009966;
+}
+.card-footer {
+  border-top: 1px solid rgba(192, 183, 183, 0.301);
+  /* background-color: limegreen; */
+}
+.card-footer .email-icon,
+.phone--icon {
+  width: 35px;
+  height: 35px;
+}
+.phone--icon {
+  background-color: #d0fae594;
+}
+.card-operation  button {
+  background-color: rgb(255, 252, 252);
+  color:gray;
+}
+.card-operation .fav button:hover,
+.card-operation .fav button.active {
+  background-color: #fef3c6e1;
+  color:#FFB900;
+}
+.card-operation .emg button:hover,
+.card-operation .emg button.active {
+  color:rgba(255, 0, 0, 0.824);
+  background-color: #f2d3d5cf;
+}
+
+.card-operation .update button:hover {
+  color: #0137e6;
+  background-color: #dae0f5;
+}
+
+.card-operation .delete button:hover {
+  color: rgb(235, 4, 4);
+  background-color: #fae1e2;
+}
+.relation-badge {
+  color: rgb(124, 114, 33);
+  background-color: rgb(254, 247, 194);
+}
+.card-emg-badge {
+  color: #ec003f;
+  background-color: #fff1f2;
+}
+/* ?====================aside ================ */
+
+.aside-card {
+  min-width: 310px;
+  box-shadow: 0px 0px 10px 1px rgb(224, 224, 224);
+}
+.aside-card-header {
+  background-color: #fff4e7a4;
+}
+.aside-card-contact {
+  background-color: #e5eff838;
+}
+.aside-card-contact:hover {
+  background-color: #fae0be46;
+}
+.aside-card-contact:hover .phone--icon {
+  background-color: #00bc7d;
+}
+
+.aside-card-contact.emg--card .phone--icon {
+  background-color: #ffe4e6;
+}
+
+.aside-card-contact.emg--card .phone--icon i {
+  color: #ff2056;
+}
+.aside-card-contact.emg--card:hover .phone--icon {
+  background-color: #ff2056;
+}
+.aside-card-contact:hover .phone--icon i {
+  color: white;
+}
+.aside-card-icon {
+  width: 33px;
+  height: 33px;
+  background-color: #ff9200;
+}
+
+.aside-card-contact-profile {
+  width: 38px;
+  height: 38px;
+  background-color: #ff9200;
+}
+/*& ============= Modal ========== */
+.contact-img {
+  width: 100px;
+  height: 100px;
+  background-color: #2776ff;
+}
+.contact-img i {
+  font-size: 33px;
+  color: white;
+}
+.contact-img-container label {
+  background-color: rgba(224, 224, 224, 0.718);
+  transition: background-color var(--main-duration);
+}
+.contact-img-container label:hover {
+  background-color: rgba(182, 182, 182, 0.684);
+}
+textarea.form-control {
+  resize: none;
+  min-height: 80px;
+  max-height: 100px;
+}
+
+form,
+form .form-control {
+  font-size: 14px;
+}
+
+.modal .fav i {
+  color: #ffb900;
+}
+.modal .emg i {
+  color: red;
+}
+
+.form-btns button {
+  flex-grow: 1;
+
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: none;
+}
+.save-contact-btn {
+  color: white;
+  background-image: linear-gradient(to right, #7d23fd, #5039f7);
+}
+.cancel--btn:hover {
+  background-color: #e5e7eb;
+}
+.modal-body::-webkit-scrollbar {
+  scrollbar-width: none;
+}
